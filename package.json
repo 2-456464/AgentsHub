@@ -1,0 +1,39 @@
+{
+  "name": "agent-hub",
+  "version": "1.0.0",
+  "description": "A sleek desktop client for managing and launching AI agent CLI tools",
+  "main": "main.js",
+  "scripts": {
+    "start": "set \"ELECTRON_RUN_AS_NODE=\" && .\\node_modules\\electron\\dist\\electron.exe .",
+    "build": "electron-builder",
+    "build:win": "electron-builder --win"
+  },
+  "keywords": [
+    "agent",
+    "AI",
+    "CLI",
+    "desktop"
+  ],
+  "author": "Agent Hub",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^32.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.agenthub.app",
+    "productName": "Agent Hub",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "node-pty": "^1.1.0",
+    "xterm": "^5.3.0",
+    "xterm-addon-fit": "^0.8.0"
+  }
+}
